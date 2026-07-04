@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python / uv
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local personal data & exports (CVs, LinkedIn CSV, Telegram config)
+data/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
